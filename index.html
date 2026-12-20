@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PrintFix - Printer troubleshooting, repair guides, maintenance, and technical support.">
+    <title>PrintFix | Printer Repair Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Print<span>Fix</span></a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#printers">Printers</a>
+                <a href="#guides">Repair Guides</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <span class="hero-label">PRINTER TROUBLESHOOTING CENTER</span>
+
+            <h1>Printer Problems?<br>
+                <span>Let's Fix Them.</span>
+            </h1>
+
+            <p>
+                Find solutions to common printer problems through
+                easy-to-follow troubleshooting and repair guides.
+            </p>
+
+            <a href="#printers" class="primary-btn">Explore Printers</a>
+        </div>
+    </section>
+
+    <!-- Printer Section -->
+    <section class="section" id="printers">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">PRINTER DATABASE</span>
+                <h2>Find Your Printer</h2>
+                <p>Select your printer brand or search for your specific model.</p>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search printer model (e.g. Epson L3110)..."
+                    oninput="searchPrinter()"
+                >
+            </div>
+
+            <!-- Brand Filters -->
+            <div class="filter-container">
+                <button class="filter-btn active" onclick="filterBrand('All', this)">All</button>
+                <button class="filter-btn" onclick="filterBrand('Epson', this)">Epson</button>
+                <button class="filter-btn" onclick="filterBrand('HP', this)">HP</button>
+                <button class="filter-btn" onclick="filterBrand('Canon', this)">Canon</button>
+                <button class="filter-btn" onclick="filterBrand('Brother', this)">Brother</button>
+            </div>
+
+            <!-- Printer List -->
+            <div id="printers">
+                <div class="printer-grid" id="printerList"></div>
+
+                <div id="noResults" class="no-results" style="display: none;">
+                    <h3>No printer found</h3>
+                    <p>Try searching for another model or select a different brand.</p>
+                </div>
+            </div>
+
+            <!-- Printer Details -->
+            <div id="printerDetails" class="printer-details" style="display: none;"></div>
+
+        </div>
+    </section>
+
+    <!-- Repair Guides -->
+    <section class="section guides-section" id="guides">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">TROUBLESHOOTING</span>
+                <h2>Common Printer Problems</h2>
+                <p>Learn about common printer issues and their possible solutions.</p>
+            </div>
+
+            <div class="guide-grid">
+
+                <div class="guide-card">
+                    <div class="guide-icon">⚡</div>
+                    <h3>Printer Won't Turn On</h3>
+                    <p>Diagnose power supply, cables, and electrical connection problems.</p>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">📄</div>
+                    <h3>Paper Jam</h3>
+                    <p>Learn how to safely remove stuck paper and prevent paper jams.</p>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🖨️</div>
+                    <h3>Poor Print Quality</h3>
+                    <p>Fix faded prints, missing colors, smudges, and clogged printheads.</p>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🔌</div>
+                    <h3>Printer Offline</h3>
+                    <p>Troubleshoot USB, Wi-Fi, connection, and driver-related issues.</p>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">🔊</div>
+                    <h3>Unusual Noise</h3>
+                    <p>Identify possible mechanical problems and unusual printer sounds.</p>
+                </div>
+
+                <div class="guide-card">
+                    <div class="guide-icon">📑</div>
+                    <h3>Lines on Paper</h3>
+                    <p>Understand and troubleshoot unwanted lines appearing on prints.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section class="safety-section">
+        <div class="container safety-content">
+            <div class="safety-icon">⚠️</div>
+
+            <div>
+                <h2>Safety First</h2>
+                <p>
+                    Always turn off and unplug your printer before opening
+                    its casing or handling internal components. Allow hot
+                    components, especially laser printer fusers, to cool down.
+                    Electrical board repairs and live measurements should only
+                    be performed by qualified personnel.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container about-content">
+            <span class="section-label">ABOUT PRINTFIX</span>
+            <h2>Your Guide to Printer Troubleshooting</h2>
+            <p>
+                PrintFix is an informational website designed to help users
+                understand common printer problems, identify possible causes,
+                and follow troubleshooting procedures. It provides printer
+                information, repair guides, maintenance tips, and basic
+                technical references.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="#home" class="footer-logo">Print<span>Fix</span></a>
+
+            <p class="footer-description">
+                Your guide to printer troubleshooting and maintenance.
+            </p>
+
+            <div class="footer-divider"></div>
+
+            <p class="copyright">
+                © 2026 PrintFix. All rights reserved.
+            </p>
+
+            <p class="creator-credit">
+                Made with care by <strong>Mark Christian Ilustrisimo</strong>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
